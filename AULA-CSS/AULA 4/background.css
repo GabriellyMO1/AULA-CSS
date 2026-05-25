@@ -1,0 +1,11 @@
+body {
+    background-color: rgb(149, 248, 124);
+    background-image: url('turmahello.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+div {
+    height: 100vh;
+}

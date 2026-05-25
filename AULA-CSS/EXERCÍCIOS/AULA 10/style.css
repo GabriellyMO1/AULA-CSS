@@ -1,0 +1,48 @@
+.container {
+  height: 70vh;
+  background-color: rgba(252, 247, 221, 0.774);
+  border: 1px solid rgb(0, 0, 0);
+  display: grid;
+  padding: 10px;
+
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(6, 1fr);
+  grid-template-areas:
+    "header header header header header header"
+    "main main main main main prop"
+    "main main main main main prop"
+    "propp propp section section section section"
+    "propp propp section section section section"
+    "footer footer footer footer footer footer";
+}
+
+.container div {
+  color: whitesmoke;
+  padding: 10px;
+}
+
+.cx1 {
+  background-color: cadetblue;
+  grid-area: header;
+}
+.cx2 {
+  background-color: aqua;
+  grid-area: main;
+}
+.cx3 {
+  background-color: darkblue;
+  grid-area: section;
+}
+.cx4 {
+  background-color: cornflowerblue;
+  grid-area: main prop;
+}
+
+.cx5 {
+  color: cadetblue;
+  grid-area: prop;
+}
+.cx6 {
+  color: chocolate;
+  grid-area: footer;
+}

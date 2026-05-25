@@ -1,0 +1,19 @@
+body {
+    background-color: aliceblue;
+}
+h1 {
+  color: cornflowerblue;
+    text-align: center;
+  text-shadow: 5px 5px 3px rgba(100, 148, 237, 0.39);
+  font-style: oblique;
+
+
+  
+}
+p {
+    line-height: 150%;
+    font-size: 20px;
+    font-family:BJ+Cree;
+    font-weight: 100;
+    color: darkblue;
+}

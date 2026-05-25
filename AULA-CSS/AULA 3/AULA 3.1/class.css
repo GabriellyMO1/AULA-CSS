@@ -1,0 +1,31 @@
+* {
+    background-color: aliceblue;
+    font-size: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.cor_texto {
+    color: blueviolet;
+    font-size: 20px;
+    text-align: center;
+}
+ p.tamanho_fonte {
+    font-size: 22px;
+    text-align: center;
+}
+.cor_paragrafo {
+    color: darkred;
+   font-size: 20px;
+   text-align: center;
+}
+#titulo {
+    color: rgb(43, 107, 226);
+    text-align: center;
+}
+main p {
+    background-color: rgba(181, 252, 252, 0.541);
+}
+    h1,h2 {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }

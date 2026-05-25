@@ -1,0 +1,43 @@
+main {
+    border-radius: 10px;
+    margin: 0 auto;
+    width: 800px;
+    border: 4px double rgb(235, 152, 204);
+    padding: 20px;
+    overflow: auto;
+    text-align: center;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-shadow: 5px 5px 5px rgb(163, 66, 158);
+}
+
+img {
+    /*border: 1px solid;*/
+    float: right;
+    margin: 10px;
+}
+
+p {
+    background-color: rgb(253, 223, 249);
+    padding: 25px;
+}
+
+.clear {
+    text-align: center;
+    clear: both;
+}
+
+/*span {
+    float: ;
+    clear: ;
+    height: ;
+    width:largura ;
+    box-sizing:permite que o valor do padding fique incluso na altura/largura do elemento ;
+    overflow: ;
+    scroll-behavior: ;
+
+    /*vh|vh|vmin|vmax*/
+/*

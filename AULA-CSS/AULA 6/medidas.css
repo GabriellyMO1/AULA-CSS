@@ -1,0 +1,21 @@
+:root {
+    font-size: 62.5%; /*10px*/
+    scroll-behavior: smooth;
+}
+
+#menu1 {
+    background-color: blanchedalmond;
+    height: 100vh;
+ 
+}
+
+#menu2 {
+    background-color: rgb(252, 222, 177);
+    height: 100vh;
+}
+
+#menu3 {
+    background-color: rgb(243, 203, 142);
+    height: 100vh;
+    
+}

@@ -1,0 +1,49 @@
+.container {
+    height: 500px;
+    width: 800px;
+    border: 2px double cornflowerblue;
+    background-color: rgb(251, 252, 249);
+    display: flex;
+    justify-content: ;
+    
+    /*-direction: rtl;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+
+    flex-direction: row;
+    align-items: flex-start;
+    flex-wrap: wrap-reverse;
+    flex-flow: row wrap;
+    justify-content:;*/
+}
+
+.cx {
+    height: 60px;
+    width: 60px;
+    border: 1px solid rgb(1, 30, 163);
+    margin: 5px;
+    text-align: center;
+}
+
+.cx1 {
+    background-color: rgb(2, 2, 168);
+    font-weight: 700;
+    color: white;
+    order: 3;
+    flex-grow: 2;
+}
+
+.cx2 {
+    background-color: darkcyan;
+    color: white;
+    font-weight: 700;
+    order: 1;
+    flex-grow: 2;
+}
+.cx3 {
+    background-color: darkturquoise;
+    color: white;
+    font-weight: 700;
+    order: 2;
+    flex: grow 2;;
+}

@@ -1,0 +1,14 @@
+
+h1 { 
+    background-color: rgb(252, 195, 233);
+   
+    border: 2px outset rgb(54, 3, 50);
+}
+
+figure {
+    text-align: center;
+}
+
+figcaption {
+    font-size: 14px;
+}

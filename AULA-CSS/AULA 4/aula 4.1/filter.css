@@ -1,0 +1,7 @@
+body {
+    background-color: aliceblue;
+}
+
+img {
+    filter: drop-shadow(10px 10 px 5px);
+}

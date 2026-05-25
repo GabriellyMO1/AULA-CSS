@@ -1,0 +1,16 @@
+body {
+    background-color: cornflowerblue;
+}
+
+@media screen (min-widht:481) and (max-widht:768) {
+  p{
+    text-align: center;
+    font-size: 1.5em;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@media screen (max-widht:480px) {
+ 
+}
+
+@media ()
